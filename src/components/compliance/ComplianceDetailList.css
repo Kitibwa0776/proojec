@@ -1,0 +1,162 @@
+.compliance-detail-container {
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.detail-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+.detail-subtitle {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.checks-list {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.checks-list > * {
+  border-top: 1px solid #e5e7eb;
+}
+
+.check-item {
+  padding: 1.5rem;
+  transition: background-color 0.2s;
+}
+
+.check-item:hover {
+  background-color: #f9fafb;
+}
+
+.check-content {
+  display: flex;
+  gap: 1rem;
+}
+
+.check-icon-wrapper {
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.status-icon {
+  flex-shrink: 0;
+}
+
+.status-pass {
+  color: #10b981;
+}
+
+.status-fail {
+  color: #ef4444;
+}
+
+.status-warning {
+  color: #f59e0b;
+}
+
+.status-pending {
+  color: #9ca3af;
+}
+
+.check-details {
+  flex: 1;
+}
+
+.check-header-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.check-rule-id {
+  padding: 0.25rem 0.5rem;
+  background-color: #f3f4f6;
+  color: #374151;
+  font-size: 0.75rem;
+  font-family: 'Courier New', monospace;
+  font-weight: 500;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.check-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.check-evidence {
+  color: #374151;
+  font-size: 0.875rem;
+  font-style: italic;
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.check-footer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.confidence-meter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.confidence-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.confidence-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.confidence-bar-bg {
+  width: 96px;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.confidence-bar-fill {
+  height: 100%;
+  background-color: #4f46e5;
+  border-radius: 9999px;
+  transition: width 0.3s ease;
+}
+
+.confidence-value {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #111827;
+  min-width: 36px;
+}
+
+.review-badge {
+  padding: 0.25rem 0.5rem;
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 9999px;
+}

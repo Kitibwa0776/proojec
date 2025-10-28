@@ -1,0 +1,1 @@
+ErrorBoundary component lives in this folder. It's auto-created by the assistant to help surface render errors.
